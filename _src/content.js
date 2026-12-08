@@ -279,8 +279,8 @@ const SERVICE_PAGES = {
 /* "What brings you in?" matcher on the home page. Each concern maps to services and practitioners
    using only what their own bios and the clinic's pages say they treat. */
 const CONCERNS = [
-  { id: 'back-neck', label: 'Back or neck pain', services: ['osteopathy', 'physiotherapy', 'massage-therapy', 'acupuncture'], team: ['justin-marco', 'steve-shelmov', 'marco-de-palma', 'sammy', 'erik-pasquino'], why: 'Osteopathy and physiotherapy both treat back and neck pain hands-on; massage eases the muscle tension around it, and acupuncture helps with pain relief.' },
-  { id: 'sports', label: 'Sports injury', services: ['athletic-therapy', 'physiotherapy', 'therapeutic-sports-massage', 'kinesiology-taping'], team: ['shirel-bronizer', 'steve-shelmov', 'marco-de-palma', 'sammy'], why: 'Assessment, rehab and taping to get you back to your sport, plus deep work on tight muscles.' },
+  { id: 'back-neck', label: 'Back or neck pain', services: ['osteopathy', 'physiotherapy', 'massage-therapy', 'acupuncture'], team: ['justin-marco', 'marco-de-palma', 'sammy', 'erik-pasquino'], why: 'Osteopathy and physiotherapy both treat back and neck pain hands-on; massage eases the muscle tension around it, and acupuncture helps with pain relief.' },
+  { id: 'sports', label: 'Sports injury', services: ['athletic-therapy', 'physiotherapy', 'therapeutic-sports-massage', 'kinesiology-taping'], team: ['shirel-bronizer', 'marco-de-palma', 'sammy'], why: 'Assessment, rehab and taping to get you back to your sport, plus deep work on tight muscles.' },
   { id: 'kids', label: 'Kids & teens', services: ['osteopathy', 'physiotherapy', 'massage-therapy', 'therapeutic-sports-massage'], labels: { physiotherapy: 'Teen physiotherapy', 'massage-therapy': 'Kids & teen massage', 'therapeutic-sports-massage': 'Kids & teen sports massage' }, team: ['justin-marco', 'marco-de-palma', 'andrea-pellegrino', 'sammy'], why: 'Care for growing bodies and young athletes: osteopathy, teen physiotherapy, and kids and teen massage and sports massage.' },
   { id: 'chronic', label: 'Chronic pain', services: ['osteopathy', 'acupuncture', 'naturopathy'], team: ['justin-marco', 'erik-pasquino', 'dr-angelica-dimita'], why: 'Chronic pain is what OSTEO+ specializes in, with whole-body osteopathy at the centre.' },
   { id: 'jaw', label: 'Jaw pain or clenching (TMJ)', services: ['tmj', 'acupuncture', 'massage-therapy', 'lymphatic-drainage-massage'], labels: { 'lymphatic-drainage-massage': 'Buccal facial massage' }, team: ['sammy', 'erik-pasquino', 'andrea-pellegrino'], why: 'Massage techniques and acupuncture aimed at the jaw muscles and the root cause of the tension, plus buccal (intraoral) facial massage with Andrea.' },
@@ -368,16 +368,7 @@ const BIOS = {
       'He has since added teachings from Functional Range Systems, the Postural Restoration Institute and Oxygen Advantage. Sammy works in clinic and gym settings with people from all walks of life, specializing in joint longevity, postural integration and breathing dysfunction.'
     ]
   },
-  'steve-shelmov': {
-    short: 'Physiotherapist',
-    old: 'steve',
-    creds: ['MSc Physical Therapy, Queen’s University', 'BSc Kinesiology & Health Science, York University'],
-    bio: [
-      'Steve has had a wide range of injuries over the years, from organized sports, weight training and long hours at a desk. Those experiences introduced him to physiotherapy for both recovery and injury prevention, and sparked his interest in it as a career.',
-      'Steve earned his Master of Science in Physical Therapy from Queen’s University and holds a Bachelor of Kinesiology & Health Science from York University.',
-      'He has extensive experience with athletes of all ages and backgrounds, keeps up with current research, and takes an evidence-based approach. His treatment combines functional movement patterns, manual therapy and individualized exercise programs to help patients return to activity, reduce pain and reach their health and fitness goals.'
-    ]
-  },  'marco-de-palma': {
+  'marco-de-palma': {
     short: 'Physiotherapist',
     creds: ['Registered Physiotherapist, College of Physiotherapists of Ontario', 'Master’s in Physical Therapy, Queen’s University (2018)', 'Kinesiology (major) and Biology (minor), York University (2014)'],
     focus: ['Post-surgical rehab', 'Sports injuries', 'Dizziness & balance (vestibular)'],

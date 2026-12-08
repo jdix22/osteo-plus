@@ -26,14 +26,14 @@ The "OSTEO+ on Instagram" section near the bottom of the home page shows @osteop
 Content lives in `_src/content.js` (services, bios, prices, FAQs) and `assets/js/shared.js` (address, phone, hours, team list, Jane ids). Rebuild with `node _src/build.js`. Bump `BUILD` in shared.js on every change so browsers fetch the new CSS/JS.
 
 ## Questions for the clinic
-Settled (Jordan, 5 Nov 2026): Dr. Flora and Thalia removed (old addresses forward to the team page); Fanda Wong stays (not on Jane yet, so her Book button goes to the general booking page); Marco De Palma added with his Jane photo and bio; all prices now match Jane.
+Settled (Jordan): Steve Shelmov removed 8 Dec 2026 (Marco took over; his old addresses forward to Marco's page); Dr. Flora and Thalia removed (old addresses forward to the team page); Fanda Wong stays (not on Jane yet, so her Book button goes to the general booking page); Marco De Palma added with his Jane photo and bio; all prices now match Jane.
 
 1. **Fanda Wong** isn't on the Jane booking page. Add her there so she gets a direct "Book with Fanda" link?
 2. When prices change on Jane, update `PRICING` in `_src/content.js` (and the "from $" lines in service descriptions) to match.
 3. The site advertises the **free 15-minute initial consultation** (osteopathy, acupuncture, athletic therapy) and Dr. Angelica's **free phone consultation**, taken from Jane. OK to show?
 4. Hours show **Sunday closed** (the old site lists Mon–Sat only). Correct?
 5. The FAQ says RMT massage comes with **RMT receipts**. True for all RMTs? Do you direct-bill insurance?
-6. Steve's surname (Shelmov) and Dr. Angelica's surname (Dimita) come from Jane and the blog. OK to show? Is Sammy a Registered Massage Therapist?
+6. Dr. Angelica's surname (Dimita) come from Jane and the blog. OK to show? Is Sammy a Registered Massage Therapist?
 7. **Google reviews:** the home page shows "Rated 5.0 on Google from 120+ client reviews" (as on Google, 9 Nov 2026) with a link to the Google listing. The rating is typed in (SITE.google in shared.js), so update it if it changes. To show individual reviews, send the ones you want (and that reviewers are OK being quoted).
 9. **Award badges:** done (Canadian Choice Award Winner 2025 and 2026, top-right of the home hero; files in assets/img/brand/). Add future years to `awards` in shared.js with a matching image.
 8. Contact form currently opens the visitor's email app. Want it to send directly (free form service)?

@@ -55,7 +55,6 @@
     { slug: 'dr-angelica-dimita', name: 'Dr. Angelica Dimita, ND', first: 'Dr. Angelica', role: 'Naturopathic Doctor', jane: 9, services: ['naturopathy'] },
     { slug: 'andrea-pellegrino', name: 'Andrea Pellegrino, RMT', first: 'Andrea', role: 'Registered Massage Therapist · Lymphatic Drainage', jane: 14, services: ['lymphatic-drainage-massage', 'massage-therapy'] },
     { slug: 'sammy', name: 'Sammy', first: 'Sammy', role: 'Massage Therapist · Fascial Stretch Therapist', jane: 12, services: ['fascial-stretch-therapy', 'therapeutic-sports-massage', 'tmj', 'massage-therapy'] },
-    { slug: 'steve-shelmov', name: 'Steve Shelmov', first: 'Steve', role: 'Physiotherapist', jane: 15, services: ['physiotherapy'] },
     { slug: 'marco-de-palma', name: 'Marco De Palma', first: 'Marco', role: 'Registered Physiotherapist', jane: 16, services: ['physiotherapy'] },
     { slug: 'shirel-bronizer', name: 'Shirel Bronizer', first: 'Shirel', role: 'Certified Athletic Therapist', jane: 3, services: ['athletic-therapy', 'fascial-stretch-therapy', 'kinesiology-taping'] }
   ].map(p => ({ ...p, photo: `assets/img/team/${p.slug}.webp`, book: JANE(p.jane), path: `team/${p.slug}/` }));
@@ -108,7 +107,7 @@
   const icon = (name, cls = 'i') => `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICON[name]}</svg>`;
 
   // Version stamp for CSS/JS links so browsers pick up changes (bump on every deploy).
-  const BUILD = '20261119a';
+  const BUILD = '20261208a';
 
   /* ---------- <head> ---------- */
   function head({ title, desc, path = '', root = '', image = 'assets/img/brand/og-osteo-plus.png', imageAlt, type = 'website', jsonld = [], noindex = SITE.noindex, extraHead = '' }) {

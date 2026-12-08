@@ -784,6 +784,8 @@ const moved = {
 Object.entries(C.BIOS).forEach(([slug, b]) => b.old && (moved[b.old] = `team/${slug}/`));
 // Practitioners no longer with the clinic: their old addresses go to the team page.
 ['flora', 'thalia', 'team/dr-flora', 'team/thalia'].forEach(from => (moved[from] = 'about-us/'));
+// Steve left; Marco took over his patients.
+['steve', 'team/steve-shelmov'].forEach(from => (moved[from] = 'team/marco-de-palma/'));
 Object.entries(moved).forEach(([from, to]) => redirect(from, to));
 
 // Pages listed in the sitemap (blog posts are added from data/posts.json by shared.sitemap).
